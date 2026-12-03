@@ -1,0 +1,11 @@
+{
+	"id": "bases-bug-triage",
+	"name": "Bases Bug Triage",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Prioritize bug reports by severity, reproduction status, and owner over Bases table views.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
